@@ -1,11 +1,14 @@
 use freya::prelude::*;
 
+#[derive(PartialEq, Debug)]
 pub enum C {
     BG,
     TB,
     W,
     VC,
     D,
+    AB600,
+    AB700,
     AB950,
     C,
 }
@@ -18,6 +21,8 @@ impl C {
             Self::W => Color::from_hex("FFFFFF").unwrap(),
             Self::VC => Color::from_hex("CFCD96").unwrap(),
             Self::D => Color::from_hex("0E1B25").unwrap(),
+            Self::AB600 => Color::from_hex("366c96").unwrap(),
+            Self::AB700 => Color::from_hex("295170").unwrap(),
             Self::AB950 => Color::from_hex("09131a").unwrap(),
             Self::C => Color::from_hex("102313").unwrap(),
         }
@@ -30,6 +35,8 @@ impl C {
             Self::W => from_hex_to_rgba("FFFFFF", o),
             Self::VC => from_hex_to_rgba("CFCD96", o),
             Self::D => from_hex_to_rgba("0E1B25", o),
+            Self::AB600 => from_hex_to_rgba("366c96", o),
+            Self::AB700 => from_hex_to_rgba("295170", o),
             Self::AB950 => from_hex_to_rgba("09131a", o),
             Self::C => from_hex_to_rgba("102313", o),
         }

@@ -19,7 +19,7 @@ categories = ["Game"]
 authors = ["devonk15"]
 
 [workspace.dependencies]
-freya = { version = "0.5.3", features = ["gif", "router", "borderless"] }
+freya = { version = "0.5.4", features = ["gif", "router", "borderless"] }
 reqwest = { version = "0.13", features = ["json", "form"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
@@ -45,3 +45,4 @@ auth = { path = "./crates/auth"}
 config = { path = "./crates/config"}
 view = { path = "./crates/view"}
 java = { path = "./crates/java"}
+atom = { path = "./crates/atom" }
