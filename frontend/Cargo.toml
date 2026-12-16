@@ -10,3 +10,4 @@ authors.workspace = true
 freya.workspace = true
 utils.workspace = true
 open.workspace = true
+freya-css.workspace = true

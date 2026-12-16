@@ -1,4 +1,5 @@
 use freya::{prelude::*};
+use freya_css::CssExt;
 use utils::C;
 
 pub fn settings() -> impl IntoElement {
@@ -9,12 +10,9 @@ pub fn settings() -> impl IntoElement {
             rect()
                 .child(
                     label()
+                        .css("text-align: center; padding: 4px 0px 0px 0px; font-size: 24px; color: white;")
                         .text("Config")
-                        .color(Color::WHITE)
-                        .font_size(24)
                         .font_family("A Pompadour")
-                        .text_align(TextAlign::Center)
-                        .padding(Gaps::new(4., 0., 0., 0.))
                 )
                 .child(
                     rect()

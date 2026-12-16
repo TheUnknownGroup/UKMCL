@@ -6,6 +6,7 @@ members = [
     "crates/config",
     "crates/java",
     "crates/view",
+    "crates/freya-css"
 ]
 
 default-members = ["frontend/"]
@@ -39,6 +40,7 @@ discord-rich-presence = "1"
 fastnbt = "2"
 regex = "1"
 open = "5"
+freya-css = { path = "./crates/freya-css" }
 
 utils = { path = "./crates/utils"}
 auth = { path = "./crates/auth"}
