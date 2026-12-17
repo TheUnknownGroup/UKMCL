@@ -10,7 +10,7 @@ pub fn settings() -> impl IntoElement {
             rect()
                 .child(
                     label()
-                        .css("text-align: center; padding: 4px 0px 0px 0px; font-size: 24px; color: white;")
+                        .class("config")
                         .text("Config")
                         .font_family("A Pompadour")
                 )
@@ -22,11 +22,8 @@ pub fn settings() -> impl IntoElement {
                                 .child(
                                     label()
                                         .text("Login")
-                                        .color(Color::WHITE)
-                                        .font_size(20)
-                                        .text_align(TextAlign::Center)
+                                        .class("login")
                                         .font_family("A Pompadour")
-                                        .padding(Gaps::new(2., 0., 6., 0.))
                                 )
                         )
                         .child(

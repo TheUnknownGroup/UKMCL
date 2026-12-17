@@ -1,13 +1,33 @@
 use freya::{borderless::BorderlessPlugin, prelude::*, router::*};
+use freya_css::StyleSheet;
 use utils::check;
 use crate::routes::*;
 
 pub mod components;
-pub mod routes;
 pub mod layout;
+pub mod routes;
+
 fn main() {
     let _ = check();
-    
+
+    StyleSheet::load(
+        r#"
+            .config {
+                text-align: center;
+                padding: 4px 0px 0px 0px;
+                font-size: 24px;
+                color: white;
+            }
+
+            .login {
+                color: white;
+                font-size: 20px;
+                text-align: center;
+                padding: 2px 0px 6px 0px;
+            }
+        "#
+    );
+
     launch(
         LaunchConfig::new()
             .with_font("A Pompadour", Bytes::from_static(include_bytes!("../assets/fonts/A_Pompadour/02_APompadourTextSample.ttf")))
@@ -26,6 +46,6 @@ fn main() {
     );
 }
 
-fn app() -> impl IntoElement {   
+fn app() -> impl IntoElement {
     Router::<Pages>::new(|| RouterConfig::default())
 }

@@ -10,7 +10,8 @@ pub enum C {
     AB600,
     AB700,
     AB950,
-    C,
+    C600,
+    C900,
 }
 
 impl C {
@@ -24,7 +25,8 @@ impl C {
             Self::AB600 => Color::from_hex("366c96").unwrap(),
             Self::AB700 => Color::from_hex("295170").unwrap(),
             Self::AB950 => Color::from_hex("09131a").unwrap(),
-            Self::C => Color::from_hex("102313").unwrap(),
+            Self::C600 => Color::from_hex("3f8d4d").unwrap(),
+            Self::C900 => Color::from_hex("102313").unwrap(),
         }
     }
 
@@ -38,7 +40,8 @@ impl C {
             Self::AB600 => from_hex_to_rgba("366c96", o),
             Self::AB700 => from_hex_to_rgba("295170", o),
             Self::AB950 => from_hex_to_rgba("09131a", o),
-            Self::C => from_hex_to_rgba("102313", o),
+            Self::C600 => from_hex_to_rgba("3f8d4d", o),
+            Self::C900 => from_hex_to_rgba("102313", o),
         }
     }
 }

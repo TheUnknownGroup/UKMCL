@@ -6,10 +6,10 @@ use crate::{device_code::request_code, microsoft::poll_for_token, minecraft::{ge
 
 pub mod device_code;
 pub mod microsoft;
+pub mod minecraft;
+pub mod refresh;
 pub mod xbox;
 pub mod xsts;
-pub mod refresh;
-pub mod minecraft;
 
 // pub const CLIENT_ID: &str = match option_env!("MC_CLIENT_ID") { Some(id) => id, None => "fallback-id" };
 pub const CLIENT_ID: &str = "56bb5bc5-ab86-4960-bf94-20e638adc063";
@@ -19,7 +19,6 @@ const XBOX_URL: &str = "https://user.auth.xboxlive.com/user/authenticate";
 const XSTS_URL: &str = "https://xsts.auth.xboxlive.com/xsts/authorize";
 const MC_AUTH: &str = "https://api.minecraftservices.com/authentication/login_with_xbox";
 const MC_PROF: &str = "https://api.minecraftservices.com/minecraft/profile";
-
 
 #[derive(Debug, Serialize, Deserialize, Clone)]
 pub struct Authenticated {

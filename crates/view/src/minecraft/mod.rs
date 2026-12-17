@@ -1,9 +1,10 @@
-pub mod library;
-pub mod download;
-pub mod assets;
-pub mod version;
 use serde::Deserialize;
 use std::collections::HashMap;
+
+pub mod assets;
+pub mod download;
+pub mod library;
+pub mod version;
 
 #[derive(Deserialize, Debug)]
 #[serde(rename_all = "camelCase")]

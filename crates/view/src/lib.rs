@@ -1,5 +1,5 @@
-pub mod request;
 pub mod minecraft;
+pub mod request;
 
 pub use request::fabric::*;
 pub use request::install::*;
@@ -171,7 +171,7 @@ pub async fn fetch_all_minecraft(name: &str, loader: &str, loader_version: &str,
           jvm_args: &resolved.jvm_args,
           game_args: &resolved.game_args,
      })?;
-     
+
      Ok(resp)
 }
 

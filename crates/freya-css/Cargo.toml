@@ -1,0 +1,13 @@
+[package]
+edition = "2024"
+name = "freya-css"
+version = "0.1.0"
+description = "Unofficial fork of Wilovy09's freya-css 0.2.0. This version of the crate is updated for Freya 0.5.4"
+repository = "https://github.com/Wilovy09/freya-css"
+
+[dependencies]
+freya-core = "0.5.4"
+torin = "0.5.4"
+
+[dev-dependencies]
+freya = "0.5.4"

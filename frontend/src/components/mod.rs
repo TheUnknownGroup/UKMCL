@@ -1,5 +1,6 @@
-pub mod title_bar;
+pub mod instance_components;
 pub mod panel;
-pub mod instance_create_button;
+pub mod title_bar;
+
 pub use title_bar::title_bar;
 pub use panel::panel;

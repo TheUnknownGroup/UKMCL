@@ -7,3 +7,5 @@ sites.txt
 .env.*
 dist/
 .zed/
+
+.rautomod

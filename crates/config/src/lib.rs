@@ -1,8 +1,8 @@
-pub mod auth_microsoft;
 pub mod account;
-pub mod write;
-pub mod instance;
 pub mod atomic;
+pub mod auth_microsoft;
+pub mod instance;
+pub mod write;
 
 pub use account::*;
 pub use instance::*;
